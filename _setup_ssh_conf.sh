@@ -6,6 +6,7 @@ SSH_DIR_PATH=$HOME/.ssh
 
 tee "${SSH_DIR_PATH}/config" <<EOF >/dev/null
 Include ./config.d/*
+Include ./*/config
 
 Host *
     ServerAliveInterval 60
