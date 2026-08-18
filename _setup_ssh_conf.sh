@@ -9,8 +9,8 @@ Include ./config.d/*
 Include ./*/config
 
 Host *
-    ServerAliveInterval 60
-    ServerAliveCountMax 5
+    ServerAliveInterval 15
+    ServerAliveCountMax 3
     AddKeysToAgent yes
     IdentitiesOnly yes
 EOF
